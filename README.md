@@ -403,6 +403,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0994-rotting-oranges](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1254-number-of-closed-islands) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -438,12 +439,14 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0200-number-of-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0200-number-of-islands) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1254-number-of-closed-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1254-number-of-closed-islands) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1254-number-of-closed-islands) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Brainteaser
 |  |
 | ------- |
@@ -475,4 +478,8 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3737-count-subarrays-with-majority-element-i) |
+## Graph Theory
+|  |
+| ------- |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 <!---LeetCode Topics End-->
