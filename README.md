@@ -26,6 +26,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0200-number-of-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0454-4sum-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0454-4sum-ii) |
 | [0542-01-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0542-01-matrix) |
 | [0622-design-circular-queue](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0704-binary-search) |
@@ -83,6 +84,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0205-isomorphic-strings](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
+| [0454-4sum-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0454-4sum-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1331-rank-transform-of-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
