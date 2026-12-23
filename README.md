@@ -39,6 +39,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [1091-shortest-path-in-binary-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1254-number-of-closed-islands) |
 | [1331-rank-transform-of-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1331-rank-transform-of-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1732-find-the-highest-altitude](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1732-find-the-highest-altitude) |
 | [1882-process-tasks-using-servers](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1882-process-tasks-using-servers) |
@@ -162,6 +163,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0242-valid-anagram](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0912-sort-an-array) |
 | [1331-rank-transform-of-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1331-rank-transform-of-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -387,6 +389,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0912-sort-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1882-process-tasks-using-servers](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1882-process-tasks-using-servers) |
 ## Merge Sort
 |  |
