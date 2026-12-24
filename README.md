@@ -223,6 +223,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0189-rotate-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0204-count-primes) |
 | [0292-nim-game](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0788-rotated-digits](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0788-rotated-digits) |
 | [0866-prime-palindrome](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0866-prime-palindrome) |
@@ -480,6 +481,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
