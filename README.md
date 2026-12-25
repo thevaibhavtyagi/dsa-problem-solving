@@ -225,6 +225,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0292-nim-game](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0788-rotated-digits) |
 | [0866-prime-palindrome](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0866-prime-palindrome) |
 | [1927-sum-game](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1927-sum-game) |
@@ -334,6 +335,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [0078-subsets](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Quicksort
@@ -429,6 +431,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0200-number-of-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0994-rotting-oranges](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1254-number-of-closed-islands) |
@@ -466,6 +469,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1254-number-of-closed-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1254-number-of-closed-islands) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
