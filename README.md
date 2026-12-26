@@ -71,6 +71,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [3737-count-subarrays-with-majority-element-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3838-weighted-word-mapping](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3903-smallest-stable-index-i) |
@@ -101,6 +102,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3842-toggle-light-bulbs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -168,6 +170,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
+| [3842-toggle-light-bulbs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -179,6 +182,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [3360-stone-removal-game](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
