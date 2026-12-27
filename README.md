@@ -224,6 +224,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | ------- |
 | [0009-palindrome-number](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0204-count-primes) |
 | [0292-nim-game](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0292-nim-game) |
@@ -364,6 +365,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | ------- |
 | [0022-generate-parentheses](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0542-01-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0678-valid-parenthesis-string) |
@@ -521,4 +523,8 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
