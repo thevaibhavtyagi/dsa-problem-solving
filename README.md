@@ -28,6 +28,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0200-number-of-islands](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0204-count-primes) |
 | [0300-longest-increasing-subsequence](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0454-4sum-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0454-4sum-ii) |
@@ -374,6 +375,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0678-valid-parenthesis-string) |
 | [0788-rotated-digits](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0788-rotated-digits) |
@@ -539,4 +541,12 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0300-longest-increasing-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
