@@ -145,6 +145,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [1021-remove-outermost-parentheses](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1143-longest-common-subsequence](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1189-maximum-number-of-balloons) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -379,6 +380,7 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 | [0542-01-matrix](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0678-valid-parenthesis-string) |
 | [0788-rotated-digits](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0788-rotated-digits) |
+| [1143-longest-common-subsequence](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1143-longest-common-subsequence) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3693-climbing-stairs-ii](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/3693-climbing-stairs-ii) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -549,4 +551,8 @@ Documenting my daily journey of mastering Data Structures &amp; Algorithms, patt
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/0416-partition-equal-subset-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/thevaibhavtyagi/dsa-problem-solving/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
